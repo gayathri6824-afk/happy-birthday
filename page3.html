@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page 3 - Letter</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:
+        radial-gradient(circle at top,#8b0000 0%,#300000 20%,#07172e 60%,#030710 100%);
+    overflow-x:hidden;
+    font-family:'Caveat',cursive;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+/* Tiny Webs */
+.web{
+    position:fixed;
+    width:160px;
+    opacity:.15;
+    pointer-events:none;
+}
+
+.web1{
+    top:0;
+    left:0;
+}
+
+.web2{
+    top:0;
+    right:0;
+    transform:rotate(90deg);
+}
+
+.web3{
+    bottom:0;
+    left:0;
+    transform:rotate(-90deg);
+}
+
+.web4{
+    bottom:0;
+    right:0;
+    transform:rotate(180deg);
+}
+
+/* Letter Paper */
+
+.paper{
+
+    width:min(750px,92%);
+    background:#f8f2e8;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.03) 1px, transparent 1px);
+
+    background-size:100% 34px;
+
+    padding:55px;
+    border-radius:10px;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.5);
+
+    border:2px solid #d6c5a8;
+
+    position:relative;
+}
+
+.paper::before{
+    content:"";
+    position:absolute;
+    inset:12px;
+    border:1px solid rgba(150,100,50,.25);
+    border-radius:6px;
+}
+
+h1{
+    text-align:center;
+    color:#b10018;
+    font-family:'Cinzel',serif;
+    margin-bottom:35px;
+    letter-spacing:2px;
+}
+
+#typing{
+
+    font-size:34px;
+    color:#222;
+    line-height:1.8;
+    white-space:pre-wrap;
+}
+
+.cursor{
+    color:#b10018;
+    animation:blink .8s infinite;
+}
+
+@keyframes blink{
+50%{
+opacity:0;
+}
+}
+
+/* Spider */
+
+.spider{
+    position:fixed;
+    top:-120px;
+    left:50%;
+    transform:translateX(-50%);
+    animation:swing 4s ease-in-out infinite;
+}
+
+.string{
+    width:2px;
+    height:180px;
+    background:white;
+    margin:auto;
+}
+
+.spider-body{
+    width:18px;
+    height:18px;
+    background:black;
+    border-radius:50%;
+    margin:auto;
+}
+
+@keyframes swing{
+
+0%,100%{
+transform:translateX(-50%) rotate(-5deg);
+}
+
+50%{
+transform:translateX(-50%) rotate(5deg);
+}
+
+}
+
+.next-page{
+    position:fixed;
+    bottom:30px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:15px 30px;
+    background:#ff2d8d;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+    box-shadow:0 0 20px rgba(255,45,141,.5);
+    transition:.3s;
+}
+
+.next-page:hover{
+    background:#ff4fa8;
+    transform:translateX(-50%) scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Decorative Webs -->
+
+<svg class="web web1" viewBox="0 0 200 200">
+<path d="M0 0L200 200M0 50L150 200M50 0L200 150M0 100L100 200M100 0L200 100M0 150L50 200M150 0L200 50" stroke="white" fill="none"/>
+<path d="M0 0Q70 70 0 140M0 0Q100 40 140 0M0 0Q40 100 0 200" stroke="white" fill="none"/>
+</svg>
+
+<svg class="web web2" viewBox="0 0 200 200">
+<path d="M0 0L200 200M0 50L150 200M50 0L200 150M0 100L100 200M100 0L200 100M0 150L50 200M150 0L200 50" stroke="white" fill="none"/>
+</svg>
+
+<svg class="web web3" viewBox="0 0 200 200">
+<path d="M0 0L200 200M0 50L150 200M50 0L200 150M0 100L100 200M100 0L200 100M0 150L50 200M150 0L200 50" stroke="white" fill="none"/>
+</svg>
+
+<svg class="web web4" viewBox="0 0 200 200">
+<path d="M0 0L200 200M0 50L150 200M50 0L200 150M0 100L100 200M100 0L200 100M0 150L50 200M150 0L200 50" stroke="white" fill="none"/>
+</svg>
+
+<!-- Spider -->
+
+<div class="spider">
+<div class="string"></div>
+<div class="spider-body"></div>
+</div>
+
+<!-- Paper -->
+
+<div class="paper">
+
+<h1> A Letter For My Amazing Sister</h1>
+
+<div id="typing"></div>
+
+</div>
+
+<script>
+
+const message=`Happy Birthday, Panda ❤️
+
+Today isn't just another day...
+it's the day my favorite sis came into this world.
+
+Thank you for always being there,
+for making us laugh,
+for annoying us just enough,
+and for filling life with beautiful memories.
+
+I hope this year brings you endless happiness,
+good health,
+crazy adventures,
+and every dream you've been waiting for.
+
+No matter how much we grow,
+you'll always be my little superhero.
+
+Love you forever.
+
+❤️ Your fav sis`;
+
+const text=document.getElementById("typing");
+
+let i=0;
+
+function type(){
+
+if(i<message.length){
+
+text.innerHTML+=message.charAt(i);
+
+i++;
+
+setTimeout(type,45);
+
+}else{
+
+text.innerHTML+='<span class="cursor">|</span>';
+
+}
+
+}
+
+window.onload=type;
+
+</script>
+
+<a href="page4.html" class="next-page">
+    ✨ Continue to the Next Chapter ✨   
+</a>
+
+</body>
+</html>

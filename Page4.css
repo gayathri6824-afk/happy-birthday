@@ -1,0 +1,694 @@
+/* ==========================
+   Google Font
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(180deg,#050505,#111,#000);
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    color:white;
+
+}
+
+/* ==========================
+   Pink Glow Background
+========================== */
+
+#backgroundGlow{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at top,
+    rgba(255,20,147,.35),
+    transparent 40%),
+
+    radial-gradient(circle at bottom,
+    rgba(255,105,180,.18),
+    transparent 45%),
+
+    linear-gradient(#000,#0b0b0b);
+
+    z-index:-5;
+
+}
+
+/* ==========================
+   Glass Card
+========================== */
+
+#main{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.glassCard{
+
+    width:min(800px,95%);
+
+    padding:55px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+
+    0 0 30px rgba(255,20,147,.3),
+
+    0 25px 80px rgba(0,0,0,.5);
+
+}
+
+/* ==========================
+   Badge
+========================== */
+
+.badge{
+
+display:inline-block;
+
+padding:8px 18px;
+
+border-radius:40px;
+
+background:#ff2d8d;
+
+font-size:13px;
+
+font-weight:600;
+
+letter-spacing:2px;
+
+margin-bottom:25px;
+
+}
+
+/* ==========================
+   Heading
+========================== */
+
+h1{
+
+font-size:3rem;
+
+margin-bottom:10px;
+
+font-weight:700;
+
+color:white;
+
+text-shadow:
+
+0 0 20px hotpink;
+
+}
+
+.subtitle{
+
+font-family:'Great Vibes',cursive;
+
+font-size:34px;
+
+color:#ffc1dd;
+
+margin-bottom:25px;
+
+}
+
+hr{
+
+border:none;
+
+height:1px;
+
+background:rgba(255,255,255,.2);
+
+margin-bottom:35px;
+
+}
+
+/* ==========================
+   Typing Text
+========================== */
+
+#typingText{
+
+white-space:pre-wrap;
+
+line-height:2;
+
+font-size:18px;
+
+color:#ffeef8;
+
+min-height:320px;
+
+}
+
+#cursor{
+
+font-size:22px;
+
+color:#ff4fa8;
+
+animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:0;
+
+}
+
+}
+
+/* ==========================
+   Button
+========================== */
+
+#surpriseBtn{
+
+margin-top:35px;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff2d8d;
+
+color:white;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+opacity:0;
+
+transition:.4s;
+
+box-shadow:
+
+0 0 20px hotpink;
+
+}
+
+#surpriseBtn:hover{
+
+transform:scale(1.08);
+
+background:#ff4fa8;
+
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+
+text-align:center;
+
+padding:20px;
+
+color:#ffc1dd;
+
+font-size:14px;
+
+letter-spacing:1px;
+
+}
+
+
+
+/* ==========================================
+   PART 2
+   Floating Hearts • Sparkles • Particles
+   Responsive • Animations
+========================================== */
+
+
+/* ==========================
+   Floating Hearts
+========================== */
+
+#hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-2;
+
+}
+
+#hearts span{
+
+    position:absolute;
+
+    font-size:28px;
+
+    opacity:.7;
+
+    animation:heartFloat linear infinite;
+
+}
+
+#hearts span:nth-child(1){
+
+left:8%;
+
+animation-duration:12s;
+
+}
+
+#hearts span:nth-child(2){
+
+left:25%;
+
+animation-duration:15s;
+
+animation-delay:2s;
+
+}
+
+#hearts span:nth-child(3){
+
+left:45%;
+
+animation-duration:13s;
+
+animation-delay:5s;
+
+}
+
+#hearts span:nth-child(4){
+
+left:65%;
+
+animation-duration:16s;
+
+animation-delay:3s;
+
+}
+
+#hearts span:nth-child(5){
+
+left:82%;
+
+animation-duration:11s;
+
+animation-delay:1s;
+
+}
+
+#hearts span:nth-child(6){
+
+left:94%;
+
+animation-duration:18s;
+
+animation-delay:6s;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(110vh) scale(.8);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:.8;
+
+}
+
+100%{
+
+transform:translateY(-120px)
+translateX(40px)
+scale(1.3)
+rotate(20deg);
+
+opacity:0;
+
+}
+
+}
+
+
+/* ==========================
+   Sparkles
+========================== */
+
+#sparkles{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+#sparkles::before,
+#sparkles::after{
+
+content:"";
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background-image:
+
+radial-gradient(circle,#fff 1px,transparent 1px);
+
+background-size:120px 120px;
+
+opacity:.35;
+
+animation:twinkle 4s ease-in-out infinite;
+
+}
+
+#sparkles::after{
+
+animation-delay:2s;
+
+opacity:.2;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.15;
+
+}
+
+50%{
+
+opacity:.5;
+
+}
+
+}
+
+
+/* ==========================
+   Pink Particles
+========================== */
+
+#particles{
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:-3;
+
+}
+
+#particles::before{
+
+content:"";
+
+position:absolute;
+
+width:200%;
+
+height:200%;
+
+background-image:
+
+radial-gradient(circle,
+rgba(255,105,180,.25) 2px,
+transparent 2px);
+
+background-size:90px 90px;
+
+animation:particleMove 25s linear infinite;
+
+}
+
+@keyframes particleMove{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-180px);
+
+}
+
+}
+
+
+/* ==========================
+   Floating Decorations
+========================== */
+
+.floating{
+
+position:fixed;
+
+font-size:28px;
+
+animation:floatItem 7s ease-in-out infinite;
+
+pointer-events:none;
+
+}
+
+.star1{
+
+top:10%;
+
+left:8%;
+
+}
+
+.star2{
+
+top:20%;
+
+right:10%;
+
+}
+
+.star3{
+
+bottom:22%;
+
+left:12%;
+
+}
+
+.star4{
+
+bottom:18%;
+
+right:12%;
+
+}
+
+.star5{
+
+top:48%;
+
+left:6%;
+
+}
+
+.star6{
+
+top:60%;
+
+right:6%;
+
+}
+
+@keyframes floatItem{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+
+/* ==========================
+   Card Animation
+========================== */
+
+.glassCard{
+
+animation:cardAppear 1.2s ease;
+
+}
+
+@keyframes cardAppear{
+
+0%{
+
+opacity:0;
+
+transform:translateY(60px) scale(.92);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+
+/* ==========================
+   Background Glow
+========================== */
+
+#backgroundGlow{
+
+animation:pulseGlow 6s ease-in-out infinite;
+
+}
+
+@keyframes pulseGlow{
+
+0%,100%{
+
+filter:brightness(1);
+
+}
+
+50%{
+
+filter:brightness(1.2);
+
+}
+
+}
+
+
+/* ==========================
+   Mobile
+========================== */
+
+@media(max-width:768px){
+
+.glassCard{
+
+padding:30px 22px;
+
+}
+
+h1{
+
+font-size:2rem;
+
+}
+
+.subtitle{
+
+font-size:24px;
+
+}
+
+#typingText{
+
+font-size:16px;
+
+line-height:1.8;
+
+}
+
+.badge{
+
+font-size:11px;
+
+}
+
+#surpriseBtn{
+
+width:100%;
+
+}
+
+.floating{
+
+font-size:22px;
+
+}
+
+}
