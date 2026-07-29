@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>In Your Pink Era 💖</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="page4.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- Background -->
+<!-- ========================= -->
+
+<div id="backgroundGlow"></div>
+
+<div id="sparkles"></div>
+
+<div id="particles"></div>
+
+<div id="hearts">
+
+<span>💖</span>
+<span>🩷</span>
+<span>💗</span>
+<span>💕</span>
+<span>💖</span>
+<span>🩷</span>
+
+</div>
+
+<!-- ========================= -->
+<!-- Main Card -->
+<!-- ========================= -->
+
+<section id="main">
+
+<div class="glassCard">
+
+<div class="badge">
+
+✨ FOR MY STAR ✨
+
+</div>
+
+
+<p class="subtitle">
+
+Welcome to your Pink Era.
+
+</p>
+
+<hr>
+
+<div id="typingText"></div>
+
+<span id="cursor">|</span>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Floating Decorations -->
+<!-- ========================= -->
+
+<div class="floating star1">⭐</div>
+<div class="floating star2">✨</div>
+<div class="floating star4">🌸</div>
+<div class="floating star5">✨</div>
+<div class="floating star6">💖</div>
+
+<footer>
+
+Made with endless love 💕
+
+</footer>
+
+<!-- ========================= -->
+<!-- Script -->
+<!-- ========================= -->
+
+<script>
+
+const message=`
+
+To my little sister,
+Happy 14th birthday, my baby.
+
+Fourteen. I still can't believe we're here already. Sometimes I look at you and still see the little girl who held my hand without thinking twice. Now you're becoming someone with her own opinions, her own dreams, and her own little world. It's beautiful... and, honestly, a little hard for me to accept because you'll always be my lil girl.
+
+As you grow older, people will tell you who you should be, how you should look, how you should act. I hope you never shrink yourself just to make someone else comfortable. Be loud when you're happy. Be gentle when you want to. Cry when you need to. Laugh until your stomach hurts. Love with your whole heart. And never apologize for taking up space.
+
+I hope you always remember that real beauty isn't about looking perfect. It's about being confident enough to be yourself. That's something no one can take away from you.
+
+Life won't always be easy. Some days you'll doubt yourself. Some people will leave. Some dreams will change. But I need you to remember one thing *you will never have to face any of it alone*
+
+No matter how old you get, no matter how busy life becomes, you'll always have me. On your best days, I'll celebrate you. On your worst days, I'll remind you who you are until you remember it yourself.
+
+once again happy 14
+
+I love you more than words could ever explain.
+Your annoying but forever-loving big sister 🖤💖
+
+`;
+
+const typing=document.getElementById("typingText");
+
+const cursor=document.getElementById("cursor");
+
+let i=0;
+
+function type(){
+
+if(i<message.length){
+
+typing.innerHTML+=message.charAt(i);
+
+i++;
+
+let speed=25;
+
+if(message.charAt(i)=="\n") speed=120;
+
+setTimeout(type,speed);
+
+}else{
+
+cursor.style.display="none";
+
+document.getElementById("surpriseBtn").style.opacity="1";
+
+}
+
+}
+
+window.onload=()=>{
+
+setTimeout(type,800);
+
+}
+
+document.getElementById("surpriseBtn").onclick=function(){
+
+window.location.href="page5.html";
+
+}
+
+</script>
+
+</body>
+</html>
